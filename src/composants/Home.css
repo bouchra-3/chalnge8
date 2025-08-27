@@ -1,0 +1,68 @@
+.home-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  min-height: 90vh;
+  background: linear-gradient(135deg, #e6f9f0, #fefae0);
+  text-align: center;
+  padding: 2rem;
+  position: relative;
+  overflow: hidden;
+}
+
+
+.home-container::before,
+.home-container::after {
+  content: "🐾";
+  position: absolute;
+  font-size: 3rem;
+  opacity: 0.15;
+}
+
+.home-container::before {
+  top: 20px;
+  left: 20px;
+}
+
+.home-container::after {
+  bottom: 20px;
+  right: 20px;
+}
+
+.home-title {
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: #2e7d32; 
+  margin-bottom: 1rem;
+  font-family: "Poppins", sans-serif;
+  text-shadow: 2px 2px 6px rgba(0,0,0,0.15);
+}
+
+.home-subtitle {
+  font-size: 1.3rem;
+  color: #4e342e; 
+  max-width: 700px;
+  line-height: 1.6;
+  margin-bottom: 2rem;
+  font-style: italic;
+}
+
+.home-btn {
+  display: inline-block;
+  padding: 14px 28px;
+  background: linear-gradient(90deg, #66bb6a, #a5d6a7); 
+  color: white;
+  font-size: 1.2rem;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 16px;
+  border: 2px solid #388e3c;
+  transition: transform 0.3s ease, box-shadow 0.3s ease, background 0.3s ease;
+}
+
+.home-btn:hover {
+  transform: scale(1.08) rotate(-1deg);
+  box-shadow: 0px 6px 16px rgba(0,0,0,0.25);
+  background: linear-gradient(90deg, #388e3c, #81c784); 
+}

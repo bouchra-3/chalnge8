@@ -1,0 +1,31 @@
+
+.search-bar {
+  width: 100%;
+  max-width: 400px;
+  padding: 12px 16px;
+  font-size: 1rem;
+  border: 2px solid #a7c957;
+  border-radius: 25px;
+  outline: none;
+  transition: all 0.3s ease;
+  background: #f0fdf4; 
+  color: #333;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.search-bar:focus {
+  border-color: #588157; 
+  background: #d9f99d; 
+  box-shadow: 0 4px 12px rgba(88, 129, 87, 0.4);
+}
+
+
+.search-bar::placeholder {
+  color: #6b7280; 
+  font-style: italic;
+}
+
+
+.search-bar:hover {
+  transform: scale(1.02);
+}
